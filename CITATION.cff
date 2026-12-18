@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this list, please cite it as below. Se você usar esta lista, cite conforme abaixo."
+type: dataset
+title: "dados-abertos-por-nicho: fontes oficiais de dados abertos no Brasil por nicho (IBGE, DataSUS, CNJ, Receita Federal, Banco Central, INEP, CAGED, ANS, ANVISA e outras) para quem produz conteúdo"
+abstract: "Curated list of official open data sources in Brazil, grouped by niche (general, labor, accounting and taxes, retail, health, law and justice, education, real estate and construction, finance and insurance, vehicles and traffic, energy, food and restaurants, tourism, agribusiness, telecom and technology), for content writers and SEO and GEO professionals: body, what it publishes, update frequency as the source declares, formats, license or terms of use, link and check date, plus sources evaluated and left out with the reason. Curated by Lucas Ferraz."
+version: 1.0.0
+date-released: 2026-12-18
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: CC-BY-4.0
+repository-code: "https://github.com/LucasFerrazSEO/dados-abertos-por-nicho"
+url: "https://lucasferraz.com"
+keywords:
+  - open-data
+  - dados-abertos
+  - fontes-de-dados
+  - official-statistics
+  - ibge
+  - datasus
+  - banco-central
+  - inep
+  - cnj
+  - content-marketing
+  - seo
+  - generative-engine-optimization
+  - geo
+  - brazil
+  - dataset
+  - awesome-list

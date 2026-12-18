@@ -1,0 +1,2144 @@
+{
+  "niches": [
+    {
+      "id": "geral",
+      "name": {
+        "pt": "Geral (transversal)",
+        "en": "General (cross-niche)",
+        "es": "General (transversal)"
+      },
+      "intro": {
+        "pt": "Fontes que servem a qualquer nicho: estatísticas do IBGE, o catálogo federal de dados abertos, séries do Ipea e do Banco Central e o cadastro de empresas.",
+        "en": "Sources that serve any niche: IBGE statistics, the federal open data catalog, Ipea and Central Bank series and the company register.",
+        "es": "Fuentes que sirven a cualquier nicho: estadísticas del IBGE, el catálogo federal de datos abiertos, series del Ipea y del Banco Central y el registro de empresas."
+      },
+      "sources": [
+        {
+          "id": "ibge-sidra",
+          "name": "SIDRA, Sistema IBGE de Recuperação Automática",
+          "body": "IBGE",
+          "url": "https://sidra.ibge.gov.br/",
+          "publishes": {
+            "pt": "Tabelas de todas as pesquisas do IBGE (PNAD Contínua, IPCA, PMC, PMS, PAM, Censo e outras), por Brasil, estado e município.",
+            "en": "Tables from every IBGE survey (PNAD Contínua, IPCA, PMC, PMS, PAM, Census and others), by country, state and municipality.",
+            "es": "Tablas de todas las encuestas del IBGE (PNAD Contínua, IPCA, PMC, PMS, PAM, Censo y otras), por país, estado y municipio."
+          },
+          "frequency": {
+            "pt": "varia por pesquisa; a página inicial mostra a data de cada divulgação",
+            "en": "varies by survey; the home page shows the date of each release",
+            "es": "varía por encuesta; la página inicial muestra la fecha de cada publicación"
+          },
+          "formats": [
+            "painel",
+            "csv",
+            "xlsx",
+            "ods",
+            "api"
+          ],
+          "license": {
+            "pt": "não declarada na página; o Termo de Uso do portal do IBGE não traz licença para os dados",
+            "en": "not stated on the page; the IBGE portal terms of use grant no license for the data",
+            "es": "no declarada en la página; los términos de uso del portal del IBGE no otorgan licencia para los datos"
+          },
+          "license_url": "https://www.ibge.gov.br/acesso-informacao/acoes-e-programas/politica-de-privacidade.html",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "ibge-cidades",
+          "name": "Cidades@",
+          "body": "IBGE",
+          "url": "https://cidades.ibge.gov.br/",
+          "publishes": {
+            "pt": "Painel com indicadores do IBGE e de outros órgãos para cada um dos 5.571 municípios e para os estados.",
+            "en": "Dashboard with IBGE and other bodies' indicators for each of the 5,571 municipalities and for the states.",
+            "es": "Panel con indicadores del IBGE y de otros organismos para cada uno de los 5.571 municipios y para los estados."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "painel"
+          ],
+          "license": {
+            "pt": "não declarada na página; o Termo de Uso do portal do IBGE não traz licença para os dados",
+            "en": "not stated on the page; the IBGE portal terms of use grant no license for the data",
+            "es": "no declarada en la página; los términos de uso del portal del IBGE no otorgan licencia para los datos"
+          },
+          "license_url": "https://www.ibge.gov.br/acesso-informacao/acoes-e-programas/politica-de-privacidade.html",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "dados-gov-br",
+          "name": "Portal Brasileiro de Dados Abertos (dados.gov.br)",
+          "body": "Governo Federal (CGU)",
+          "url": "https://dados.gov.br/dados/conjuntos-dados",
+          "publishes": {
+            "pt": "Catálogo federal com 19.795 conjuntos de dados na conferência, com filtro por tema, órgão, formato, periodicidade e licença.",
+            "en": "Federal catalog with 19,795 datasets on the check date, filterable by theme, body, format, update frequency and license.",
+            "es": "Catálogo federal con 19.795 conjuntos de datos en la fecha de verificación, con filtro por tema, organismo, formato, periodicidad y licencia."
+          },
+          "frequency": {
+            "pt": "declarada em cada conjunto de dados",
+            "en": "stated in each dataset",
+            "es": "declarada en cada conjunto de datos"
+          },
+          "formats": [
+            "varia"
+          ],
+          "license": {
+            "pt": "declarada em cada conjunto de dados",
+            "en": "stated in each dataset",
+            "es": "declarada en cada conjunto de datos"
+          },
+          "license_url": "",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "ipeadata",
+          "name": "Ipeadata",
+          "body": "Ipea",
+          "url": "https://www.ipeadata.gov.br/",
+          "publishes": {
+            "pt": "Séries macroeconômicas, financeiras, regionais e sociais de várias fontes oficiais reunidas pelo Ipea, com API e pacotes para R e Python.",
+            "en": "Macroeconomic, financial, regional and social series from several official sources gathered by Ipea, with an API and R and Python packages.",
+            "es": "Series macroeconómicas, financieras, regionales y sociales de varias fuentes oficiales reunidas por el Ipea, con API y paquetes para R y Python."
+          },
+          "frequency": {
+            "pt": "varia por série",
+            "en": "varies by series",
+            "es": "varía por serie"
+          },
+          "formats": [
+            "painel",
+            "api"
+          ],
+          "license": {
+            "pt": "uso público; reprodução permitida em tabelas, gráficos, mapas e textos desde que o Ipeadata seja citado",
+            "en": "public use; reproduction allowed in tables, charts, maps and texts as long as Ipeadata is cited",
+            "es": "uso público; se permite la reproducción en tablas, gráficos, mapas y textos siempre que se cite a Ipeadata"
+          },
+          "license_url": "https://www.ipeadata.gov.br/",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "ibge-api-agregados",
+          "name": "API de dados agregados do IBGE (SIDRA)",
+          "body": "IBGE",
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados",
+          "publishes": {
+            "pt": "Catálogo e metadados das tabelas estatísticas do IBGE agrupadas por pesquisa, como Cadastro Central de Empresas e Censo Agropecuário.",
+            "en": "Catalog and metadata of IBGE statistical tables grouped by survey, such as the Central Business Register and the Agricultural Census.",
+            "es": "Catálogo y metadatos de las tablas estadísticas del IBGE agrupadas por encuesta, como el Registro Central de Empresas y el Censo Agropecuario."
+          },
+          "frequency": {
+            "pt": "Varia por tabela e é declarada nos metadados de cada uma (por exemplo mensal ou trimestral).",
+            "en": "Varies by table and is declared in each table metadata (for example monthly or quarterly).",
+            "es": "Varía según la tabla y se declara en los metadatos de cada una (por ejemplo mensual o trimestral)."
+          },
+          "formats": [
+            "api",
+            "json"
+          ],
+          "license": {
+            "pt": "não declarada na página",
+            "en": "not declared on the page",
+            "es": "no declarada en la página"
+          },
+          "license_url": "",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "ibge-ftp-downloads",
+          "name": "Downloads de estatísticas do IBGE (FTP)",
+          "body": "IBGE",
+          "url": "https://ftp.ibge.gov.br/",
+          "publishes": {
+            "pt": "Arquivos de pesquisas e censos do IBGE em pastas por tema, como Contas Nacionais, Trabalho e Rendimento e Cadastro de Empresas.",
+            "en": "Files from IBGE surveys and censuses in theme folders, such as National Accounts, Work and Income and Business Register.",
+            "es": "Archivos de encuestas y censos del IBGE en carpetas por tema, como Cuentas Nacionales, Trabajo e Ingresos y Registro de Empresas."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "varia"
+          ],
+          "license": {
+            "pt": "A página declara apenas que todos os arquivos disponíveis são públicos; não há licença nomeada.",
+            "en": "The page only states that all available files are public; no named license appears.",
+            "es": "La página solo declara que todos los archivos disponibles son públicos; no hay licencia nombrada."
+          },
+          "license_url": "https://ftp.ibge.gov.br/",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "receita-cnpj-dados-abertos",
+          "name": "Dados abertos do CNPJ (Receita Federal)",
+          "body": "Receita Federal",
+          "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/dados-abertos/cadastros",
+          "publishes": {
+            "pt": "Dados cadastrais do CNPJ, além de CAFIR e CNO, listados na seção Cadastros dos dados abertos da Receita.",
+            "en": "CNPJ registration data, plus CAFIR and CNO, listed in the Registries section of Receita open data.",
+            "es": "Datos de registro del CNPJ, además de CAFIR y CNO, listados en la sección Registros de los datos abiertos de la Receita."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "nao-verificado"
+          ],
+          "license": {
+            "pt": "rodapé do site: conteúdo sob CC BY-ND 3.0, sem licença específica para os dados nesta página",
+            "en": "site footer: content under CC BY-ND 3.0, with no specific license for the data on this page",
+            "es": "pie del sitio: contenido bajo CC BY-ND 3.0, sin licencia específica para los datos en esta página"
+          },
+          "license_url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/dados-abertos/cadastros",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "bcb-dados-abertos",
+          "name": "Portal de Dados Abertos do Banco Central",
+          "body": "Banco Central do Brasil",
+          "url": "https://dadosabertos.bcb.gov.br/dataset",
+          "publishes": {
+            "pt": "Mais de 4 mil conjuntos sobre economia e finanças, como juros, crédito, câmbio e estatísticas do Pix.",
+            "en": "More than 4 thousand datasets on economy and finance, such as interest rates, credit, exchange rates and Pix statistics.",
+            "es": "Más de 4 mil conjuntos sobre economía y finanzas, como tasas de interés, crédito, tipo de cambio y estadísticas de Pix."
+          },
+          "frequency": {
+            "pt": "Varia por conjunto: a página cita séries diárias e mensais.",
+            "en": "Varies by dataset: the page mentions daily and monthly series.",
+            "es": "Varía según el conjunto: la página menciona series diarias y mensuales."
+          },
+          "formats": [
+            "csv",
+            "json",
+            "api",
+            "pdf",
+            "zip"
+          ],
+          "license": {
+            "pt": "A listagem mostra a maioria dos conjuntos sob Open Data Commons ODbL; um conjunto sem licença especificada.",
+            "en": "The listing shows most datasets under Open Data Commons ODbL; one dataset has no specified license.",
+            "es": "El listado muestra la mayoría de los conjuntos bajo Open Data Commons ODbL; un conjunto sin licencia especificada."
+          },
+          "license_url": "https://dadosabertos.bcb.gov.br/dataset",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "saude",
+      "name": {
+        "pt": "Saúde",
+        "en": "Health",
+        "es": "Salud"
+      },
+      "intro": {
+        "pt": "Estabelecimentos, produção do SUS, mortalidade, nascimentos, saúde suplementar e produtos regulados pela Anvisa.",
+        "en": "Facilities, public health system (SUS) output, mortality, births, private health plans and products regulated by Anvisa.",
+        "es": "Establecimientos, producción del SUS, mortalidad, nacimientos, planes de salud privados y productos regulados por la Anvisa."
+      },
+      "sources": [
+        {
+          "id": "opendatasus",
+          "name": "Portal de Dados Abertos do SUS (OpenDataSUS)",
+          "body": "Ministério da Saúde",
+          "url": "https://dadosabertos.saude.gov.br/",
+          "publishes": {
+            "pt": "Conjuntos de dados de saúde por tema, como arboviroses, assistência à saúde, atenção primária e assistência farmacêutica.",
+            "en": "Health datasets by theme, such as arboviruses, health care, primary care and pharmaceutical assistance.",
+            "es": "Conjuntos de datos de salud por tema, como arbovirosis, asistencia sanitaria, atención primaria y asistencia farmacéutica."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "api"
+          ],
+          "license": {
+            "pt": "rodapé do site: conteúdo sob CC BY-ND 3.0, sem licença específica para os dados nesta página",
+            "en": "site footer: content under CC BY-ND 3.0, with no specific license for the data on this page",
+            "es": "pie del sitio: contenido bajo CC BY-ND 3.0, sin licencia específica para los datos en esta página"
+          },
+          "license_url": "https://dadosabertos.saude.gov.br/",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "tabnet-datasus",
+          "name": "TabNet (informações de saúde do DATASUS)",
+          "body": "DATASUS / Ministério da Saúde",
+          "url": "https://datasus.saude.gov.br/informacoes-de-saude-tabnet/",
+          "publishes": {
+            "pt": "Índice de tabulações de saúde por seção: indicadores, assistência, epidemiologia e morbidade, rede assistencial, estatísticas vitais, demografia e inquéritos.",
+            "en": "Index of health tabulations by section: indicators, care, epidemiology and morbidity, care network, vital statistics, demographics and surveys.",
+            "es": "Índice de tabulaciones de salud por sección: indicadores, asistencia, epidemiología y morbilidad, red asistencial, estadísticas vitales, demografía y encuestas."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "painel"
+          ],
+          "license": {
+            "pt": "não declarada na página",
+            "en": "not declared on the page",
+            "es": "no declarada en la página"
+          },
+          "license_url": "",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "cnes",
+          "name": "Cadastro Nacional de Estabelecimentos de Saúde (CNES)",
+          "body": "DATASUS / Ministério da Saúde",
+          "url": "https://cnes.datasus.gov.br/",
+          "publishes": {
+            "pt": "Consulta de estabelecimentos e profissionais de saúde, além de menu de downloads com base de dados, aplicativos e documentação.",
+            "en": "Search of health facilities and professionals, plus a downloads menu with database, applications and documentation.",
+            "es": "Consulta de establecimientos y profesionales de salud, además de menú de descargas con base de datos, aplicaciones y documentación."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "painel"
+          ],
+          "license": {
+            "pt": "não declarada na página",
+            "en": "not declared on the page",
+            "es": "no declarada en la página"
+          },
+          "license_url": "",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "ans-dados-abertos",
+          "name": "Dados Abertos da ANS (saúde suplementar)",
+          "body": "ANS",
+          "url": "https://dadosabertos.ans.gov.br/FTP/PDA/",
+          "publishes": {
+            "pt": "Diretório de conjuntos da saúde suplementar, como beneficiários, demonstrações contábeis, demandas dos consumidores, características de produtos e cadernos de informação.",
+            "en": "Directory of supplementary health datasets, such as beneficiaries, financial statements, consumer complaints, product features and information booklets.",
+            "es": "Directorio de conjuntos de salud suplementaria, como beneficiarios, estados contables, demandas de consumidores, características de productos y cuadernos de información."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "csv",
+            "ods"
+          ],
+          "license": {
+            "pt": "não declarada na página",
+            "en": "not declared on the page",
+            "es": "no declarada en la página"
+          },
+          "license_url": "",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "anvisa-dados-abertos",
+          "name": "Dados Abertos da Anvisa",
+          "body": "Anvisa",
+          "url": "http://dados.anvisa.gov.br/dados/",
+          "publishes": {
+            "pt": "Bases de medicamentos, alimentos, cosméticos, saneantes, produtos para saúde, tabaco, agrotóxicos, hemovigilância, tecnovigilância e notificações.",
+            "en": "Datasets on medicines, food, cosmetics, sanitizers, health products, tobacco, pesticides, hemovigilance, technovigilance and notifications.",
+            "es": "Bases de medicamentos, alimentos, cosméticos, saneantes, productos sanitarios, tabaco, agrotóxicos, hemovigilancia, tecnovigilancia y notificaciones."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "csv",
+            "pdf"
+          ],
+          "license": {
+            "pt": "não declarada na página",
+            "en": "not declared on the page",
+            "es": "no declarada en la página"
+          },
+          "license_url": "",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "direito-e-justica",
+      "name": {
+        "pt": "Direito e justiça",
+        "en": "Law and justice",
+        "es": "Derecho y justicia"
+      },
+      "intro": {
+        "pt": "Estatísticas do Judiciário publicadas pelo CNJ: volume de processos, tempo de tramitação e dados por tribunal.",
+        "en": "Judiciary statistics published by CNJ: caseload, case duration and data by court.",
+        "es": "Estadísticas del Poder Judicial publicadas por el CNJ: volumen de procesos, tiempo de tramitación y datos por tribunal."
+      },
+      "sources": [
+        {
+          "id": "cnj-justica-em-numeros",
+          "name": "Justiça em Números",
+          "body": "CNJ",
+          "url": "https://www.cnj.jus.br/pesquisas-judiciarias/justica-em-numeros/",
+          "publishes": {
+            "pt": "Relatório com as estatísticas oficiais do Poder Judiciário: estrutura, litigiosidade e indicadores dos tribunais, com painel e base de dados para download.",
+            "en": "Report with official Judiciary statistics: structure, litigation and court indicators, with a dashboard and downloadable database.",
+            "es": "Informe con las estadísticas oficiales del Poder Judicial: estructura, litigiosidad e indicadores de los tribunales, con panel y base de datos descargable."
+          },
+          "frequency": {
+            "pt": "Anual, desde 2004, segundo a página.",
+            "en": "Annual, since 2004, according to the page.",
+            "es": "Anual, desde 2004, según la página."
+          },
+          "formats": [
+            "pdf",
+            "painel"
+          ],
+          "license": {
+            "pt": "não declarada na página",
+            "en": "not declared on the page",
+            "es": "no declarada en la página"
+          },
+          "license_url": "",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "cnj-datajud-api-publica",
+          "name": "API Pública do Datajud",
+          "body": "CNJ",
+          "url": "https://datajud-wiki.cnj.jus.br/api-publica/",
+          "publishes": {
+            "pt": "Metadados de capas e movimentações de processos públicos dos tribunais brasileiros, vindos da Base Nacional de Dados do Poder Judiciário.",
+            "en": "Metadata of case covers and movements of public proceedings in Brazilian courts, from the national Judiciary database.",
+            "es": "Metadatos de carátulas y movimientos de procesos públicos de los tribunales brasileños, de la base nacional de datos del Poder Judicial."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "api"
+          ],
+          "license": {
+            "pt": "Termo de Uso próprio: uso apenas legal e não comercial, sem vender nem explorar comercialmente a API ou dados derivados, e sem garantia de precisão do CNJ.",
+            "en": "Own Terms of Use: lawful, non-commercial use only, no selling or commercially exploiting the API or derived data, and no accuracy guarantee from CNJ.",
+            "es": "Términos de Uso propios: solo uso lícito y no comercial, sin vender ni explotar comercialmente la API o datos derivados, y sin garantía de exactitud del CNJ."
+          },
+          "license_url": "https://datajud-wiki.cnj.jus.br/api-publica/termo-uso",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "cnj-paineis",
+          "name": "Painéis CNJ (Painel de Estatísticas do Poder Judiciário)",
+          "body": "CNJ",
+          "url": "https://www.cnj.jus.br/pesquisas-judiciarias/paineis-cnj/",
+          "publishes": {
+            "pt": "Painéis com estatísticas dos tribunais por município, classe e assunto, grandes litigantes, metas nacionais, despesas, pessoal e arrecadações.",
+            "en": "Dashboards with court statistics by municipality, class and subject, large litigants, national goals, expenses, staff and revenue.",
+            "es": "Paneles con estadísticas de los tribunales por municipio, clase y asunto, grandes litigantes, metas nacionales, gastos, personal y recaudaciones."
+          },
+          "frequency": {
+            "pt": "O Painel de Estatísticas declara atualização mensal.",
+            "en": "The Statistics Dashboard declares monthly updates.",
+            "es": "El Panel de Estadísticas declara actualización mensual."
+          },
+          "formats": [
+            "painel",
+            "api"
+          ],
+          "license": {
+            "pt": "não declarada na página",
+            "en": "not declared on the page",
+            "es": "no declarada en la página"
+          },
+          "license_url": "",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "contabilidade-e-tributos",
+      "name": {
+        "pt": "Contabilidade e tributos",
+        "en": "Accounting and taxes",
+        "es": "Contabilidad y tributos"
+      },
+      "intro": {
+        "pt": "Arrecadação federal, declarações de imposto de renda, contas públicas e transferências.",
+        "en": "Federal tax collection, income tax returns, public accounts and transfers.",
+        "es": "Recaudación federal, declaraciones del impuesto sobre la renta, cuentas públicas y transferencias."
+      },
+      "sources": [
+        {
+          "id": "receita-arrecadacao-receitadata",
+          "name": "Arrecadação e ReceitaData (Receita Federal)",
+          "body": "Receita Federal",
+          "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/dados-abertos/arrecadacao",
+          "publishes": {
+            "pt": "Resultados da arrecadação federal e repasses, com série histórica e painéis no ReceitaData.",
+            "en": "Federal revenue collection results and transfers, with historical series and dashboards in ReceitaData.",
+            "es": "Resultados de la recaudación federal y transferencias, con serie histórica y paneles en ReceitaData."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "painel"
+          ],
+          "license": {
+            "pt": "rodapé do site: conteúdo sob CC BY-ND 3.0, sem licença específica para os dados nesta página",
+            "en": "site footer: content under CC BY-ND 3.0, with no specific license for the data on this page",
+            "es": "pie del sitio: contenido bajo CC BY-ND 3.0, sin licencia específica para los datos en esta página"
+          },
+          "license_url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/dados-abertos/arrecadacao",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "receita-grandes-numeros-irpf",
+          "name": "Grandes Números do IRPF",
+          "body": "Receita Federal",
+          "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/dados-abertos/grandes-numeros-do-irpf",
+          "publishes": {
+            "pt": "Dados agregados das declarações do Imposto de Renda da Pessoa Física por ano-calendário.",
+            "en": "Aggregated data from individual income tax returns by calendar year.",
+            "es": "Datos agregados de las declaraciones del impuesto a la renta de personas físicas por año calendario."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "nao-verificado"
+          ],
+          "license": {
+            "pt": "rodapé do site: conteúdo sob CC BY-ND 3.0, sem licença específica para os dados nesta página",
+            "en": "site footer: content under CC BY-ND 3.0, with no specific license for the data on this page",
+            "es": "pie del sitio: contenido bajo CC BY-ND 3.0, sin licencia específica para los datos en esta página"
+          },
+          "license_url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/dados-abertos/grandes-numeros-do-irpf",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "portal-transparencia-download",
+          "name": "Portal da Transparência: download de dados",
+          "body": "CGU",
+          "url": "https://portaldatransparencia.gov.br/download-de-dados",
+          "publishes": {
+            "pt": "Bases do Portal da Transparência em formato aberto, como benefícios sociais, cartões, favorecidos e despesas.",
+            "en": "Transparency Portal datasets in open format, such as social benefits, cards, payees and expenses.",
+            "es": "Bases del Portal de la Transparencia en formato abierto, como beneficios sociales, tarjetas, beneficiarios y gastos."
+          },
+          "frequency": {
+            "pt": "Declarada por arquivo na própria tabela da página, por exemplo mensal.",
+            "en": "Declared per file in the page table, for example monthly.",
+            "es": "Declarada por archivo en la tabla de la página, por ejemplo mensual."
+          },
+          "formats": [
+            "csv"
+          ],
+          "license": {
+            "pt": "não declarada na página",
+            "en": "not declared on the page",
+            "es": "no declarada en la página"
+          },
+          "license_url": "",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "tesouro-transparente",
+          "name": "Tesouro Transparente (dados abertos CKAN)",
+          "body": "Tesouro Nacional",
+          "url": "https://www.tesourotransparente.gov.br/",
+          "publishes": {
+            "pt": "Estatísticas fiscais, execução orçamentária, dívida pública federal, estados e municípios e catálogo de dados abertos.",
+            "en": "Fiscal statistics, budget execution, federal public debt, states and municipalities and an open data catalog.",
+            "es": "Estadísticas fiscales, ejecución presupuestaria, deuda pública federal, estados y municipios y catálogo de datos abiertos."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "csv",
+            "pdf",
+            "zip",
+            "api"
+          ],
+          "license": {
+            "pt": "não declarada na página",
+            "en": "not declared on the page",
+            "es": "no declarada en la página"
+          },
+          "license_url": "",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "trabalho-e-emprego",
+      "name": {
+        "pt": "Trabalho e emprego",
+        "en": "Labor and employment",
+        "es": "Trabajo y empleo"
+      },
+      "intro": {
+        "pt": "Emprego formal, admissões e desligamentos, salários e o mercado de trabalho medido pelo IBGE.",
+        "en": "Formal employment, hires and separations, wages and the labor market measured by IBGE.",
+        "es": "Empleo formal, contrataciones y despidos, salarios y el mercado laboral medido por el IBGE."
+      },
+      "sources": [
+        {
+          "id": "novo-caged",
+          "name": "Novo CAGED",
+          "body": "MTE",
+          "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/estatisticas-trabalho/novo-caged",
+          "publishes": {
+            "pt": "Admissões, desligamentos e saldo do emprego formal, com resumo, tabelas e painel mensal.",
+            "en": "Hires, dismissals and net balance of formal employment, with summary, tables and monthly dashboard.",
+            "es": "Admisiones, desvinculaciones y saldo del empleo formal, con resumen, tablas y panel mensual."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "painel",
+            "xlsx",
+            "pdf"
+          ],
+          "license": {
+            "pt": "rodapé do site: conteúdo sob CC BY-ND 3.0, sem licença específica para os dados nesta página",
+            "en": "site footer: content under CC BY-ND 3.0, with no specific license for the data on this page",
+            "es": "pie del sitio: contenido bajo CC BY-ND 3.0, sin licencia específica para los datos en esta página"
+          },
+          "license_url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/estatisticas-trabalho/novo-caged",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "rais",
+          "name": "RAIS",
+          "body": "MTE",
+          "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/estatisticas-trabalho/rais",
+          "publishes": {
+            "pt": "Vínculos formais anuais: apresentação, sumário executivo, tabelas, painel e acesso aos microdados da edição RAIS 2025.",
+            "en": "Annual formal employment records: presentation, executive summary, tables, dashboard and microdata access for the RAIS 2025 edition.",
+            "es": "Vínculos formales anuales: presentación, resumen ejecutivo, tablas, panel y acceso a los microdatos de la edición RAIS 2025."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "painel",
+            "xlsx",
+            "pdf",
+            "zip"
+          ],
+          "license": {
+            "pt": "rodapé do site: conteúdo sob CC BY-ND 3.0, sem licença específica para os dados nesta página",
+            "en": "site footer: content under CC BY-ND 3.0, with no specific license for the data on this page",
+            "es": "pie del sitio: contenido bajo CC BY-ND 3.0, sin licencia específica para los datos en esta página"
+          },
+          "license_url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/estatisticas-trabalho/rais",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "microdados-rais-caged",
+          "name": "Microdados RAIS e CAGED (PDET)",
+          "body": "MTE",
+          "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/estatisticas-trabalho/microdados-rais-e-caged",
+          "publishes": {
+            "pt": "Microdados não identificados do CAGED Estatístico, da RAIS (estabelecimento e trabalhador) e do Novo CAGED, por FTP.",
+            "en": "De-identified microdata of the CAGED Statistical, RAIS (establishment and worker) and Novo CAGED, via FTP.",
+            "es": "Microdatos no identificados del CAGED Estadístico, de la RAIS (establecimiento y trabajador) y del Novo CAGED, por FTP."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "txt"
+          ],
+          "license": {
+            "pt": "rodapé do site: conteúdo sob CC BY-ND 3.0, sem licença específica para os dados nesta página",
+            "en": "site footer: content under CC BY-ND 3.0, with no specific license for the data on this page",
+            "es": "pie del sitio: contenido bajo CC BY-ND 3.0, sin licencia específica para los datos en esta página"
+          },
+          "license_url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/estatisticas-trabalho/microdados-rais-e-caged",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "pnad-continua-api-ibge",
+          "name": "PNAD Contínua trimestral (tabela 4099, via API do IBGE)",
+          "body": "IBGE",
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4099/metadados",
+          "publishes": {
+            "pt": "Taxas de desocupação e de subutilização da força de trabalho de pessoas de 14 anos ou mais.",
+            "en": "Unemployment and labor underutilization rates for people aged 14 or older.",
+            "es": "Tasas de desocupación y subutilización de la fuerza de trabajo de personas de 14 años o más."
+          },
+          "frequency": {
+            "pt": "Trimestral, conforme o metadado da tabela.",
+            "en": "Quarterly, according to the table metadata.",
+            "es": "Trimestral, según el metadato de la tabla."
+          },
+          "formats": [
+            "api",
+            "json"
+          ],
+          "license": {
+            "pt": "não declarada na página",
+            "en": "not declared on the page",
+            "es": "no declarada en la página"
+          },
+          "license_url": "",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "varejo-e-comercio",
+      "name": {
+        "pt": "Varejo e comércio",
+        "en": "Retail and trade",
+        "es": "Comercio minorista y comercio"
+      },
+      "intro": {
+        "pt": "Vendas do varejo, inflação ao consumidor e a estrutura do comércio no Brasil.",
+        "en": "Retail sales, consumer inflation and the structure of trade in Brazil.",
+        "es": "Ventas minoristas, inflación al consumidor y la estructura del comercio en Brasil."
+      },
+      "sources": [
+        {
+          "id": "ibge-pmc-api",
+          "name": "Pesquisa Mensal de Comércio, PMC (tabela 8880, via API do IBGE)",
+          "body": "IBGE",
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/8880/metadados",
+          "publishes": {
+            "pt": "Índice e variação da receita nominal e do volume de vendas no comércio varejista, base 2022 igual a 100.",
+            "en": "Index and change of nominal revenue and sales volume in retail trade, 2022 base equal to 100.",
+            "es": "Índice y variación de los ingresos nominales y del volumen de ventas del comercio minorista, base 2022 igual a 100."
+          },
+          "frequency": {
+            "pt": "Mensal, de janeiro de 2000 a outubro de 2026, conforme o metadado.",
+            "en": "Monthly, from January 2000 to October 2026, according to the metadata.",
+            "es": "Mensual, de enero de 2000 a octubre de 2026, según el metadato."
+          },
+          "formats": [
+            "api",
+            "json"
+          ],
+          "license": {
+            "pt": "não declarada na página",
+            "en": "not declared on the page",
+            "es": "no declarada en la página"
+          },
+          "license_url": "",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "ibge-ipca-api",
+          "name": "IPCA (tabela 7060, via API do IBGE)",
+          "body": "IBGE",
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/7060/metadados",
+          "publishes": {
+            "pt": "Variação mensal, acumulada e peso do IPCA para índice geral, grupos, subgrupos, itens e subitens.",
+            "en": "Monthly and cumulative change and weight of the IPCA for the general index, groups, subgroups, items and subitems.",
+            "es": "Variación mensual, acumulada y peso del IPCA para índice general, grupos, subgrupos, ítems y subítems."
+          },
+          "frequency": {
+            "pt": "Mensal, de janeiro de 2020 a novembro de 2026, conforme o metadado.",
+            "en": "Monthly, from January 2020 to November 2026, according to the metadata.",
+            "es": "Mensual, de enero de 2020 a noviembre de 2026, según el metadato."
+          },
+          "formats": [
+            "api",
+            "json"
+          ],
+          "license": {
+            "pt": "não declarada na página",
+            "en": "not declared on the page",
+            "es": "no declarada en la página"
+          },
+          "license_url": "",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "ibge-cadastro-central-empresas",
+          "name": "Cadastro Central de Empresas (tabelas via API do IBGE)",
+          "body": "IBGE",
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados",
+          "publishes": {
+            "pt": "Cerca de 40 tabelas de empresas, unidades locais, ocupação e salários por CNAE, porte e município.",
+            "en": "About 40 tables on companies, local units, employment and wages by CNAE, size and municipality.",
+            "es": "Unas 40 tablas sobre empresas, unidades locales, empleo y salarios por CNAE, tamaño y municipio."
+          },
+          "frequency": {
+            "pt": "Varia por tabela; várias constam como séries encerradas em 2021.",
+            "en": "Varies by table; several are marked as series ended in 2021.",
+            "es": "Varía según la tabla; varias constan como series finalizadas en 2021."
+          },
+          "formats": [
+            "api",
+            "json"
+          ],
+          "license": {
+            "pt": "não declarada na página",
+            "en": "not declared on the page",
+            "es": "no declarada en la página"
+          },
+          "license_url": "",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "ibge-pac",
+          "name": "Pesquisa Anual de Comércio (PAC)",
+          "body": "IBGE",
+          "url": "https://www.ibge.gov.br/estatisticas/economicas/comercio/9075-pesquisa-anual-de-comercio.html",
+          "publishes": {
+            "pt": "Estrutura do comércio atacadista, varejista e de veículos: empresas, pessoal ocupado, salários e receita.",
+            "en": "Structure of wholesale, retail and vehicle trade: companies, employees, wages and revenue.",
+            "es": "Estructura del comercio mayorista, minorista y de vehículos: empresas, personal ocupado, salarios e ingresos."
+          },
+          "frequency": {
+            "pt": "anual; a edição com dados de 2024 saiu no SIDRA em 29/07/2026",
+            "en": "annual; the edition with 2024 data was released on SIDRA on 2026-07-29",
+            "es": "anual; la edición con datos de 2024 se publicó en SIDRA el 29/07/2026"
+          },
+          "formats": [
+            "painel",
+            "csv",
+            "xlsx",
+            "ods",
+            "api"
+          ],
+          "license": {
+            "pt": "não declarada na página; o Termo de Uso do portal do IBGE não traz licença para os dados",
+            "en": "not stated on the page; the IBGE portal terms of use grant no license for the data",
+            "es": "no declarada en la página; los términos de uso del portal del IBGE no otorgan licencia para los datos"
+          },
+          "license_url": "https://www.ibge.gov.br/acesso-informacao/acoes-e-programas/politica-de-privacidade.html",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "imoveis-e-construcao",
+      "name": {
+        "pt": "Imóveis e construção",
+        "en": "Real estate and construction",
+        "es": "Inmuebles y construcción"
+      },
+      "intro": {
+        "pt": "Custo da construção, indústria da construção e crédito imobiliário.",
+        "en": "Construction costs, the construction industry and housing credit.",
+        "es": "Costo de la construcción, industria de la construcción y crédito inmobiliario."
+      },
+      "sources": [
+        {
+          "id": "sinapi-caixa",
+          "name": "SINAPI - Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil (relatórios mensais)",
+          "body": "CAIXA e IBGE",
+          "url": "https://www.caixa.gov.br/poder-publico/modernizacao-gestao/sinapi/Paginas/default.aspx",
+          "publishes": {
+            "pt": "Preços de insumos e custos de composições da construção civil por UF, mais cadernos técnicos e metodologia.",
+            "en": "Construction input prices and service composition costs by state, plus technical notebooks and methodology.",
+            "es": "Precios de insumos y costos de composiciones de la construcción por estado, más cuadernos técnicos y metodología."
+          },
+          "frequency": {
+            "pt": "Mensal, conforme a página (divulgações mensais de relatórios).",
+            "en": "Monthly, as stated on the page (monthly report releases).",
+            "es": "Mensual, según la página (divulgaciones mensuales de informes)."
+          },
+          "formats": [
+            "xlsx",
+            "pdf",
+            "zip"
+          ],
+          "license": {
+            "pt": "não declarada na página",
+            "en": "não declarada na página",
+            "es": "não declarada na página"
+          },
+          "license_url": "",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "ibge-sidra-sinapi-custo-m2",
+          "name": "SIDRA IBGE, tabela 2296: custo médio por m² e variações (SINAPI)",
+          "body": "IBGE",
+          "url": "https://sidra.ibge.gov.br/tabela/2296",
+          "publishes": {
+            "pt": "Custo médio do m² da construção em moeda corrente e variações percentuais no mês, no ano e em doze meses.",
+            "en": "Average construction cost per square meter in current currency and percentage changes in the month, the year and twelve months.",
+            "es": "Costo medio del m² de construcción en moneda corriente y variaciones porcentuales en el mes, el año y doce meses."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "xlsx",
+            "csv"
+          ],
+          "license": {
+            "pt": "não declarada na página",
+            "en": "não declarada na página",
+            "es": "não declarada na página"
+          },
+          "license_url": "",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "bcb-informacoes-mercado-imobiliario",
+          "name": "Informações do Mercado Imobiliário (crédito imobiliário)",
+          "body": "Banco Central do Brasil",
+          "url": "https://dadosabertos.bcb.gov.br/dataset?q=imobili%C3%A1rio",
+          "publishes": {
+            "pt": "Relatórios do mercado imobiliário e séries de crédito imobiliário do Sistema Financeiro Nacional.",
+            "en": "Real estate market reports and housing credit series of the national financial system.",
+            "es": "Informes del mercado inmobiliario y series de crédito inmobiliario del sistema financiero nacional."
+          },
+          "frequency": {
+            "pt": "Mensal, atualizado no último dia útil do mês, com dados após 60 dias (descrição do conjunto).",
+            "en": "Monthly, updated on the last business day of the month, with data after 60 days (dataset description).",
+            "es": "Mensual, actualizado el último día hábil del mes, con datos tras 60 días (descripción del conjunto)."
+          },
+          "formats": [
+            "api",
+            "csv",
+            "json"
+          ],
+          "license": {
+            "pt": "ODbL, conforme declarado nas páginas de conjuntos do portal (conferido no conjunto Selic); confirmar em cada conjunto.",
+            "en": "ODbL, as declared on dataset pages of the portal (checked on the Selic dataset); confirm on each dataset.",
+            "es": "ODbL, según lo declarado en las páginas de conjuntos del portal (verificado en el conjunto Selic); confirmar en cada conjunto."
+          },
+          "license_url": "https://dadosabertos.bcb.gov.br/dataset/11-taxa-de-juros---selic",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "ibge-paic",
+          "name": "Pesquisa Anual da Indústria da Construção (PAIC)",
+          "body": "IBGE",
+          "url": "https://sidra.ibge.gov.br/pesquisa/paic/tabelas",
+          "publishes": {
+            "pt": "Empresas, pessoal ocupado, salários e valor das obras da indústria da construção.",
+            "en": "Companies, employees, wages and value of works in the construction industry.",
+            "es": "Empresas, personal ocupado, salarios y valor de las obras de la industria de la construcción."
+          },
+          "frequency": {
+            "pt": "anual; a edição com dados de 2024 saiu no SIDRA em 10/06/2026",
+            "en": "annual; the edition with 2024 data was released on SIDRA on 2026-06-10",
+            "es": "anual; la edición con datos de 2024 se publicó en SIDRA el 10/06/2026"
+          },
+          "formats": [
+            "painel",
+            "csv",
+            "xlsx",
+            "ods",
+            "api"
+          ],
+          "license": {
+            "pt": "não declarada na página; o Termo de Uso do portal do IBGE não traz licença para os dados",
+            "en": "not stated on the page; the IBGE portal terms of use grant no license for the data",
+            "es": "no declarada en la página; los términos de uso del portal del IBGE no otorgan licencia para los datos"
+          },
+          "license_url": "https://www.ibge.gov.br/acesso-informacao/acoes-e-programas/politica-de-privacidade.html",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "financas-e-seguros",
+      "name": {
+        "pt": "Finanças e seguros",
+        "en": "Finance and insurance",
+        "es": "Finanzas y seguros"
+      },
+      "intro": {
+        "pt": "Juros, expectativas de mercado, crédito, mercado de capitais, seguros e títulos públicos.",
+        "en": "Interest rates, market expectations, credit, capital markets, insurance and government bonds.",
+        "es": "Tasas de interés, expectativas de mercado, crédito, mercado de capitales, seguros y títulos públicos."
+      },
+      "sources": [
+        {
+          "id": "bcb-dados-abertos-sgs",
+          "name": "Portal de Dados Abertos do Banco Central (séries do SGS, câmbio, Selic, taxas de juros por instituição, SCR, Pix)",
+          "body": "Banco Central do Brasil",
+          "url": "https://dadosabertos.bcb.gov.br/",
+          "publishes": {
+            "pt": "Séries temporais do SGS, Selic, câmbio, crédito, taxas de juros por instituição financeira, SCR e estatísticas do Pix.",
+            "en": "SGS time series, Selic, exchange rate, credit, interest rates by financial institution, SCR and Pix statistics.",
+            "es": "Series temporales del SGS, Selic, tipo de cambio, crédito, tasas de interés por institución financiera, SCR y estadísticas de Pix."
+          },
+          "frequency": {
+            "pt": "Varia por conjunto; por exemplo, a Selic declara periodicidade diária.",
+            "en": "Varies by dataset; for example, Selic declares daily periodicity.",
+            "es": "Varía según el conjunto; por ejemplo, la Selic declara periodicidad diaria."
+          },
+          "formats": [
+            "api",
+            "csv",
+            "json",
+            "pdf",
+            "zip"
+          ],
+          "license": {
+            "pt": "ODbL (Open Data Commons Open Database License), declarada na página do conjunto.",
+            "en": "ODbL (Open Data Commons Open Database License), declared on the dataset page.",
+            "es": "ODbL (Open Data Commons Open Database License), declarada en la página del conjunto."
+          },
+          "license_url": "https://dadosabertos.bcb.gov.br/dataset/11-taxa-de-juros---selic",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "bcb-expectativas-focus",
+          "name": "API Olinda Expectativas de Mercado (Relatório Focus)",
+          "body": "Banco Central do Brasil",
+          "url": "https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/documentacao",
+          "publishes": {
+            "pt": "Expectativas de mercado para indicadores econômicos, base do Relatório Focus, por serviço OData.",
+            "en": "Market expectations for economic indicators, basis of the Focus Report, through an OData service.",
+            "es": "Expectativas de mercado para indicadores económicos, base del Informe Focus, mediante un servicio OData."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "api"
+          ],
+          "license": {
+            "pt": "não declarada na página",
+            "en": "não declarada na página",
+            "es": "não declarada na página"
+          },
+          "license_url": "",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "cvm-dados-abertos",
+          "name": "Portal de Dados Abertos da CVM",
+          "body": "CVM",
+          "url": "https://dados.cvm.gov.br/",
+          "publishes": {
+            "pt": "Cadastro de regulados, companhias abertas (ITR, DFP), fundos, ofertas públicas e processos sancionadores.",
+            "en": "Register of regulated entities, listed companies (ITR, DFP), funds, public offerings and sanctioning proceedings.",
+            "es": "Registro de regulados, compañías abiertas (ITR, DFP), fondos, ofertas públicas y procesos sancionadores."
+          },
+          "frequency": {
+            "pt": "Varia por conjunto; o conjunto de demonstrações financeiras declara atualização semanal.",
+            "en": "Varies by dataset; the financial statements dataset declares weekly updates.",
+            "es": "Varía según el conjunto; el conjunto de estados financieros declara actualización semanal."
+          },
+          "formats": [
+            "csv",
+            "zip"
+          ],
+          "license": {
+            "pt": "Uso gratuito citando a fonte (Portal de Dados Abertos da CVM); conjuntos trazem ODbL no metadado.",
+            "en": "Free use citing the source (CVM Open Data Portal); datasets show ODbL in their metadata.",
+            "es": "Uso gratuito citando la fuente (Portal de Datos Abiertos de la CVM); los conjuntos indican ODbL en su metadato."
+          },
+          "license_url": "https://dados.cvm.gov.br/about",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "susep-ses",
+          "name": "SES, Sistema de Estatísticas da SUSEP",
+          "body": "SUSEP",
+          "url": "https://www2.susep.gov.br/menuestatistica/SES/principal.aspx",
+          "publishes": {
+            "pt": "Estatísticas de seguros, previdência aberta, capitalização e resseguro, extraídas dos formulários enviados pelas companhias.",
+            "en": "Statistics on insurance, open pension plans, capitalization and reinsurance, taken from forms sent by companies.",
+            "es": "Estadísticas de seguros, previsión abierta, capitalización y reaseguro, extraídas de formularios enviados por las compañías."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "painel"
+          ],
+          "license": {
+            "pt": "não declarada na página",
+            "en": "não declarada na página",
+            "es": "não declarada na página"
+          },
+          "license_url": "",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "tesouro-transparente-financas",
+          "name": "Tesouro Transparente, dados abertos (Tesouro Direto e finanças públicas)",
+          "body": "Tesouro Nacional",
+          "url": "https://www.tesourotransparente.gov.br/ckan/dataset",
+          "publishes": {
+            "pt": "91 conjuntos, entre eles taxas, operações e estoque do Tesouro Direto, dívida pública e execução orçamentária.",
+            "en": "91 datasets, including Tesouro Direto rates, operations and stock, public debt and budget execution.",
+            "es": "91 conjuntos, entre ellos tasas, operaciones y stock del Tesouro Direto, deuda pública y ejecución presupuestaria."
+          },
+          "frequency": {
+            "pt": "Varia por conjunto; Taxas dos Títulos do Tesouro Direto declara atualização diária.",
+            "en": "Varies by dataset; Tesouro Direto bond rates declare daily updates.",
+            "es": "Varía según el conjunto; las tasas de los títulos del Tesouro Direto declaran actualización diaria."
+          },
+          "formats": [
+            "csv",
+            "pdf",
+            "zip",
+            "api"
+          ],
+          "license": {
+            "pt": "ODbL (Open Data Commons) em 86 dos 91 conjuntos; alguns têm Creative Commons ou licença não especificada.",
+            "en": "ODbL (Open Data Commons) on 86 of 91 datasets; some use Creative Commons or an unspecified license.",
+            "es": "ODbL (Open Data Commons) en 86 de 91 conjuntos; algunos usan Creative Commons o licencia no especificada."
+          },
+          "license_url": "https://www.tesourotransparente.gov.br/ckan/dataset/taxas-dos-titulos-ofertados-pelo-tesouro-direto",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "educacao",
+      "name": {
+        "pt": "Educação",
+        "en": "Education",
+        "es": "Educación"
+      },
+      "intro": {
+        "pt": "Censos escolares e do ensino superior, Enem, indicadores educacionais e pós-graduação.",
+        "en": "School and higher education censuses, Enem, education indicators and graduate studies.",
+        "es": "Censos escolares y de educación superior, Enem, indicadores educativos y posgrado."
+      },
+      "sources": [
+        {
+          "id": "inep-microdados",
+          "name": "Microdados do Inep (Censo Escolar, Censo da Educação Superior, Enem)",
+          "body": "Inep",
+          "url": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados",
+          "publishes": {
+            "pt": "Microdados do Censo Escolar, do Censo da Educação Superior e do Enem, o menor nível de desagregação dos dados coletados.",
+            "en": "Microdata from the School Census, the Higher Education Census and Enem, the lowest level of disaggregation of collected data.",
+            "es": "Microdatos del Censo Escolar, del Censo de la Educación Superior y del Enem, el menor nivel de desagregación de los datos recogidos."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "zip"
+          ],
+          "license": {
+            "pt": "rodapé do site: conteúdo sob CC BY-ND 3.0, sem licença específica para os dados nesta página",
+            "en": "site footer: content under CC BY-ND 3.0, with no specific license for the data on this page",
+            "es": "pie del sitio: contenido bajo CC BY-ND 3.0, sin licencia específica para los datos en esta página"
+          },
+          "license_url": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "inep-data",
+          "name": "Inep Data (painéis de BI)",
+          "body": "Inep",
+          "url": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/inep-data",
+          "publishes": {
+            "pt": "Painéis de BI do Inep, como estatísticas do Censo Escolar e do Censo da Educação Superior, painéis do Enem, Saeb e monitoramento do PNE.",
+            "en": "Inep BI dashboards, such as School Census and Higher Education Census statistics, Enem and Saeb dashboards and PNE monitoring.",
+            "es": "Paneles de BI del Inep, como estadísticas del Censo Escolar y del Censo de la Educación Superior, paneles del Enem y Saeb y monitoreo del PNE."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "painel"
+          ],
+          "license": {
+            "pt": "rodapé do site: conteúdo sob CC BY-ND 3.0, sem licença específica para os dados nesta página",
+            "en": "site footer: content under CC BY-ND 3.0, with no specific license for the data on this page",
+            "es": "pie del sitio: contenido bajo CC BY-ND 3.0, sin licencia específica para los datos en esta página"
+          },
+          "license_url": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/inep-data",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "capes-dados-abertos",
+          "name": "Portal de Dados Abertos da Capes",
+          "body": "Capes",
+          "url": "https://dadosabertos.capes.gov.br/",
+          "publishes": {
+            "pt": "Conjuntos sobre acesso ao Portal de Periódicos, avaliação da pós-graduação stricto sensu, bolsas e auxílios e gestão da Capes.",
+            "en": "Datasets on access to the Periodicals Portal, stricto sensu graduate evaluation, scholarships and grants, and Capes management.",
+            "es": "Conjuntos sobre acceso al Portal de Periódicos, evaluación del posgrado stricto sensu, becas y ayudas, y gestión de la Capes."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "csv",
+            "xlsx",
+            "pdf",
+            "api"
+          ],
+          "license": {
+            "pt": "não declarada na página",
+            "en": "not declared on the page",
+            "es": "no declarada en la página"
+          },
+          "license_url": "",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "fnde-dados-abertos",
+          "name": "Dados Abertos do FNDE",
+          "body": "FNDE",
+          "url": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/dados-abertos",
+          "publishes": {
+            "pt": "Plano de Dados Abertos do FNDE; os conjuntos de dados ficam em Dados Abertos do FNDE no portal dados.gov.br.",
+            "en": "FNDE Open Data Plan; the datasets are in Dados Abertos do FNDE on the dados.gov.br portal.",
+            "es": "Plan de Datos Abiertos del FNDE; los conjuntos de datos están en Dados Abertos do FNDE en el portal dados.gov.br."
+          },
+          "frequency": {
+            "pt": "O plano é atualizado a cada biênio; a frequência dos conjuntos não é informada na página.",
+            "en": "The plan is updated every two years; dataset frequency is not stated on the page.",
+            "es": "El plan se actualiza cada dos años; la frecuencia de los conjuntos no se informa en la página."
+          },
+          "formats": [
+            "pdf"
+          ],
+          "license": {
+            "pt": "rodapé do site: conteúdo sob CC BY-ND 3.0, sem licença específica para os dados nesta página",
+            "en": "site footer: content under CC BY-ND 3.0, with no specific license for the data on this page",
+            "es": "pie del sitio: contenido bajo CC BY-ND 3.0, sin licencia específica para los datos en esta página"
+          },
+          "license_url": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/dados-abertos",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "alimentacao-e-restaurantes",
+      "name": {
+        "pt": "Alimentação e restaurantes",
+        "en": "Food and restaurants",
+        "es": "Alimentación y restaurantes"
+      },
+      "intro": {
+        "pt": "Consumo e gastos das famílias com alimentação, preços de alimentos, hábitos alimentares e regulação sanitária.",
+        "en": "Household food consumption and spending, food prices, eating habits and health regulation.",
+        "es": "Consumo y gasto de los hogares en alimentación, precios de alimentos, hábitos alimentarios y regulación sanitaria."
+      },
+      "sources": [
+        {
+          "id": "ibge-pof",
+          "name": "Pesquisa de Orçamentos Familiares (POF), arquivos de download",
+          "body": "IBGE",
+          "url": "https://ftp.ibge.gov.br/Orcamentos_Familiares/",
+          "publishes": {
+            "pt": "Pastas de microdados e primeiros resultados da POF 2024 a 2025 e das edições anteriores desde 1987 e 1988, base para consumo e gasto com alimentação.",
+            "en": "Microdata and first-results folders for POF 2024 to 2025 and earlier editions since 1987 and 1988, a base for food spending and consumption.",
+            "es": "Carpetas de microdatos y primeros resultados de la POF 2024 a 2025 y ediciones anteriores desde 1987 y 1988, base para consumo y gasto en alimentación."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "varia"
+          ],
+          "license": {
+            "pt": "Declaração no servidor: todos os arquivos disponíveis são públicos; licença específica não declarada",
+            "en": "Server statement: all files available here are public; no specific license declared",
+            "es": "Declaración en el servidor: todos los archivos disponibles son públicos; licencia específica no declarada"
+          },
+          "license_url": "https://ftp.ibge.gov.br/",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "conab-precos-agropecuarios",
+          "name": "Preços Agropecuários e Cesta Básica",
+          "body": "CONAB",
+          "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/precos-agropecuarios",
+          "publishes": {
+            "pt": "Pesquisa de preços de mais de 112 produtos agropecuários, consultas de preços de mercado, insumos e PGPM, e análise mensal da cesta básica nas capitais.",
+            "en": "Price survey of more than 112 agricultural products, market, input and PGPM price queries, and a monthly basket-of-staples analysis for the capitals.",
+            "es": "Encuesta de precios de más de 112 productos agropecuarios, consultas de precios de mercado, insumos y PGPM, y análisis mensual de la canasta básica en las capitales."
+          },
+          "frequency": {
+            "pt": "A página não declara periodicidade geral; as análises da cesta básica aparecem mês a mês, a última de novembro de 2026 publicada em 09/12/2026",
+            "en": "The page states no general update cycle; basket analyses appear month by month, the latest for November 2026 published on 09/12/2026",
+            "es": "La página no declara periodicidad general; los análisis de la canasta aparecen mes a mes, el último de noviembre de 2026 publicado el 09/12/2026"
+          },
+          "formats": [
+            "painel",
+            "pdf"
+          ],
+          "license": {
+            "pt": "rodapé do site: conteúdo sob CC BY-ND 3.0, sem licença específica para os dados nesta página",
+            "en": "site footer: content under CC BY-ND 3.0, with no specific license for the data on this page",
+            "es": "pie del sitio: contenido bajo CC BY-ND 3.0, sin licencia específica para los datos en esta página"
+          },
+          "license_url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/precos-agropecuarios",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "conab-prohort",
+          "name": "PROHORT, hortigranjeiros nas Ceasas",
+          "body": "CONAB",
+          "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/hortigranjeiros-prohort",
+          "publishes": {
+            "pt": "Dados de comercialização de frutas e hortaliças nas Ceasas, preços diários, boletins hortigranjeiros e diagnóstico das Ceasas.",
+            "en": "Wholesale data for fruit and vegetables in the Ceasas, daily prices, horticultural bulletins and a diagnosis of the Ceasas.",
+            "es": "Datos de comercialización de frutas y hortalizas en las Ceasas, precios diarios, boletines hortigranjeros y diagnóstico de las Ceasas."
+          },
+          "frequency": {
+            "pt": "A página oferece consulta de preços diários; periodicidade formal não informada na página",
+            "en": "The page offers daily price queries; no formal update cycle stated on the page",
+            "es": "La página ofrece consulta de precios diarios; periodicidad formal no informada en la página"
+          },
+          "formats": [
+            "painel",
+            "pdf"
+          ],
+          "license": {
+            "pt": "rodapé do site: conteúdo sob CC BY-ND 3.0, sem licença específica para os dados nesta página",
+            "en": "site footer: content under CC BY-ND 3.0, with no specific license for the data on this page",
+            "es": "pie del sitio: contenido bajo CC BY-ND 3.0, sin licencia específica para los datos en esta página"
+          },
+          "license_url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/hortigranjeiros-prohort",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "vigitel-ministerio-da-saude",
+          "name": "Vigitel, Vigilância de Fatores de Risco por Inquérito Telefônico",
+          "body": "Ministério da Saúde",
+          "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/vigitel",
+          "publishes": {
+            "pt": "Estimativas para as capitais e o Distrito Federal sobre alimentação, estado nutricional, atividade física, tabagismo e álcool, em 17 edições de 2006 a 2024.",
+            "en": "Estimates for the capitals and the Federal District on diet, nutritional status, physical activity, smoking and alcohol, in 17 editions from 2006 to 2024.",
+            "es": "Estimaciones para las capitales y el Distrito Federal sobre alimentación, estado nutricional, actividad física, tabaquismo y alcohol, en 17 ediciones de 2006 a 2024."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "pdf"
+          ],
+          "license": {
+            "pt": "rodapé do site: conteúdo sob CC BY-ND 3.0, sem licença específica para os dados nesta página",
+            "en": "site footer: content under CC BY-ND 3.0, with no specific license for the data on this page",
+            "es": "pie del sitio: contenido bajo CC BY-ND 3.0, sin licencia específica para los datos en esta página"
+          },
+          "license_url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/vigitel",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "anvisa-dados-abertos-alimentacao",
+          "name": "Dados Abertos da Anvisa",
+          "body": "ANVISA",
+          "url": "https://www.gov.br/anvisa/pt-br/acessoainformacao/dadosabertos",
+          "publishes": {
+            "pt": "Dados e bases da Anvisa para download em formatos editáveis e um portal de painéis dinâmicos de inteligência analítica sobre a área de gestão e a área finalística.",
+            "en": "Anvisa data and databases for download in editable formats and a portal of dynamic analytic dashboards on management and core regulatory areas.",
+            "es": "Datos y bases de Anvisa para descarga en formatos editables y un portal de paneles dinámicos de inteligencia analítica sobre gestión y área finalística."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "painel"
+          ],
+          "license": {
+            "pt": "rodapé do site: conteúdo sob CC BY-ND 3.0, sem licença específica para os dados nesta página",
+            "en": "site footer: content under CC BY-ND 3.0, with no specific license for the data on this page",
+            "es": "pie del sitio: contenido bajo CC BY-ND 3.0, sin licencia específica para los datos en esta página"
+          },
+          "license_url": "https://www.gov.br/anvisa/pt-br/acessoainformacao/dadosabertos",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "turismo",
+      "name": {
+        "pt": "Turismo",
+        "en": "Tourism",
+        "es": "Turismo"
+      },
+      "intro": {
+        "pt": "Chegadas de turistas, voos e passageiros e os serviços de hospedagem.",
+        "en": "Tourist arrivals, flights and passengers and accommodation services.",
+        "es": "Llegadas de turistas, vuelos y pasajeros y los servicios de alojamiento."
+      },
+      "sources": [
+        {
+          "id": "mtur-dados-abertos",
+          "name": "Dados Abertos do Ministério do Turismo",
+          "body": "Ministério do Turismo",
+          "url": "https://dados.turismo.gov.br/dataset/",
+          "publishes": {
+            "pt": "Catálogo com chegadas de turistas internacionais desde 1989 e cadastros de prestadores de serviços turísticos (agências, guias, locadoras, acampamentos).",
+            "en": "Catalog with international tourist arrivals since 1989 and registers of tourism service providers (agencies, guides, rental firms, campsites).",
+            "es": "Catálogo con llegadas de turistas internacionales desde 1989 y registros de prestadores de servicios turísticos (agencias, guías, alquiladoras, campamentos)."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "csv",
+            "xls",
+            "xlsx"
+          ],
+          "license": {
+            "pt": "Open Data Commons Open Database License (ODbL), declarada no conjunto Chegadas de Turistas Internacionais",
+            "en": "Open Data Commons Open Database License (ODbL), declared on the International Tourist Arrivals dataset",
+            "es": "Open Data Commons Open Database License (ODbL), declarada en el conjunto Llegadas de Turistas Internacionales"
+          },
+          "license_url": "https://dados.turismo.gov.br/dataset/chegada-de-turistas-internacionais",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "anac-dados-abertos",
+          "name": "Dados Abertos da ANAC, voos e operações aéreas",
+          "body": "ANAC",
+          "url": "https://sistemas.anac.gov.br/dadosabertos/",
+          "publishes": {
+            "pt": "Diretório de dados abertos com Voo Regular Ativo, dados estatísticos do transporte aéreo, percentuais de atrasos e cancelamentos, slots e horas voadas.",
+            "en": "Open data directory with Active Regular Flights, air transport statistics, delay and cancellation percentages, slots and flight hours.",
+            "es": "Directorio de datos abiertos con Vuelo Regular Activo, datos estadísticos del transporte aéreo, porcentajes de retrasos y cancelaciones, slots y horas voladas."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "csv",
+            "json"
+          ],
+          "license": {
+            "pt": "não declarada na página",
+            "en": "not declared on the page",
+            "es": "no declarada en la página"
+          },
+          "license_url": "",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "ibge-servicos-hospedagem",
+          "name": "Comércio e Serviços (hospedagem e serviços), arquivos de download",
+          "body": "IBGE",
+          "url": "https://ftp.ibge.gov.br/Comercio_e_Servicos/",
+          "publishes": {
+            "pt": "Pesquisa mensal de comércio, pesquisas anuais e pastas de Meios de Hospedagem, Serviços de Hospedagem e Pesquisa Mensal de Serviços, com notas metodológicas e fascículos.",
+            "en": "Monthly trade survey, annual surveys and folders for Accommodation Means, Accommodation Services and the Monthly Services Survey, with methodological notes and fascicles.",
+            "es": "Encuesta mensual de comercio, encuestas anuales y carpetas de Medios de Alojamiento, Servicios de Alojamiento y Encuesta Mensual de Servicios, con notas metodológicas y fascículos."
+          },
+          "frequency": {
+            "pt": "O leia-me declara periodicidade mensal só para a pesquisa de comércio; para serviços não informada na página",
+            "en": "The readme states a monthly cycle only for the trade survey; for services not stated on the page",
+            "es": "El léame declara periodicidad mensual solo para la encuesta de comercio; para servicios no informada en la página"
+          },
+          "formats": [
+            "varia"
+          ],
+          "license": {
+            "pt": "Declaração no servidor: todos os arquivos disponíveis são públicos; licença específica não declarada",
+            "en": "Server statement: all files available here are public; no specific license declared",
+            "es": "Declaración en el servidor: todos los archivos disponibles son públicos; licencia específica no declarada"
+          },
+          "license_url": "https://ftp.ibge.gov.br/",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "agro",
+      "name": {
+        "pt": "Agro",
+        "en": "Agribusiness",
+        "es": "Agro"
+      },
+      "intro": {
+        "pt": "Produção agrícola e pecuária por município, safras, Censo Agropecuário e dados do clima.",
+        "en": "Crop and livestock output by municipality, harvests, the Agricultural Census and weather data.",
+        "es": "Producción agrícola y ganadera por municipio, cosechas, Censo Agropecuario y datos del clima."
+      },
+      "sources": [
+        {
+          "id": "ibge-pam-lspa",
+          "name": "Produção Agrícola Municipal (PAM) e Levantamento Sistemático da Produção Agrícola (LSPA)",
+          "body": "IBGE",
+          "url": "https://ftp.ibge.gov.br/Producao_Agricola/",
+          "publishes": {
+            "pt": "PAM traz área plantada, quantidade, rendimento e valor por município; LSPA traz previsão e acompanhamento de safras para Brasil e UFs.",
+            "en": "PAM gives planted area, quantity, yield and value by municipality; LSPA gives crop forecasts and monitoring for Brazil and states.",
+            "es": "PAM trae área plantada, cantidad, rendimiento y valor por municipio; LSPA trae previsión y seguimiento de cosechas para Brasil y estados."
+          },
+          "frequency": {
+            "pt": "Leia-me declara PAM anual e LSPA mensal",
+            "en": "Readme states PAM is annual and LSPA is monthly",
+            "es": "El léame declara PAM anual y LSPA mensual"
+          },
+          "formats": [
+            "xls"
+          ],
+          "license": {
+            "pt": "Declaração no servidor: todos os arquivos disponíveis são públicos; licença específica não declarada",
+            "en": "Server statement: all files available here are public; no specific license declared",
+            "es": "Declaración en el servidor: todos los archivos disponibles son públicos; licencia específica no declarada"
+          },
+          "license_url": "https://ftp.ibge.gov.br/",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "ibge-ppm",
+          "name": "Pesquisa da Pecuária Municipal (PPM) e pesquisas trimestrais",
+          "body": "IBGE",
+          "url": "https://ftp.ibge.gov.br/Producao_Pecuaria/",
+          "publishes": {
+            "pt": "Efetivos de rebanhos e produção de leite, mel, lã e ovos por município, além de abate, leite, couro e ovos trimestrais.",
+            "en": "Herd sizes and production of milk, honey, wool and eggs by municipality, plus quarterly slaughter, milk, leather and egg surveys.",
+            "es": "Rebaños y producción de leche, miel, lana y huevos por municipio, además de faena, leche, cuero y huevos trimestrales."
+          },
+          "frequency": {
+            "pt": "Leia-me declara a PPM anual",
+            "en": "Readme states the PPM is annual",
+            "es": "El léame declara la PPM anual"
+          },
+          "formats": [
+            "pdf",
+            "txt"
+          ],
+          "license": {
+            "pt": "Declaração no servidor: todos os arquivos disponíveis são públicos; licença específica não declarada",
+            "en": "Server statement: all files available here are public; no specific license declared",
+            "es": "Declaración en el servidor: todos los archivos disponibles son públicos; licencia específica no declarada"
+          },
+          "license_url": "https://ftp.ibge.gov.br/",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "ibge-censo-agropecuario",
+          "name": "Censo Agropecuário, arquivos de download",
+          "body": "IBGE",
+          "url": "https://ftp.ibge.gov.br/Censo_Agropecuario/",
+          "publishes": {
+            "pt": "Resultados dos Censos Agropecuários de 1995 e 1996, 2006 e 2017.",
+            "en": "Results of the 1995 and 1996, 2006 and 2017 Agricultural Censuses.",
+            "es": "Resultados de los Censos Agropecuarios de 1995 y 1996, 2006 y 2017."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "varia"
+          ],
+          "license": {
+            "pt": "Declaração no servidor: todos os arquivos disponíveis são públicos; licença específica não declarada",
+            "en": "Server statement: all files available here are public; no specific license declared",
+            "es": "Declaración en el servidor: todos los archivos disponibles son públicos; licencia específica no declarada"
+          },
+          "license_url": "https://ftp.ibge.gov.br/",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "conab-safras",
+          "name": "Acompanhamento da Safra Brasileira",
+          "body": "CONAB",
+          "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras",
+          "publishes": {
+            "pt": "Levantamentos e boletins de safra de grãos, fibras, café e cana-de-açúcar, com tabelas de dados e calendário de divulgação.",
+            "en": "Crop surveys and bulletins for grains, fibers, coffee and sugarcane, with data tables and a release calendar.",
+            "es": "Levantamientos y boletines de cosecha de granos, fibras, café y caña de azúcar, con tablas de datos y calendario de divulgación."
+          },
+          "frequency": {
+            "pt": "Grãos e fibras mensalmente; café e cana-de-açúcar a cada quadrimestre",
+            "en": "Grains and fibers monthly; coffee and sugarcane every four months",
+            "es": "Granos y fibras mensualmente; café y caña de azúcar cada cuatrimestre"
+          },
+          "formats": [
+            "pdf"
+          ],
+          "license": {
+            "pt": "rodapé do site: conteúdo sob CC BY-ND 3.0, sem licença específica para os dados nesta página",
+            "en": "site footer: content under CC BY-ND 3.0, with no specific license for the data on this page",
+            "es": "pie del sitio: contenido bajo CC BY-ND 3.0, sin licencia específica para los datos en esta página"
+          },
+          "license_url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "inmet-dados-historicos",
+          "name": "Dados históricos de estações automáticas",
+          "body": "INMET",
+          "url": "https://portal.inmet.gov.br/dadoshistoricos",
+          "publishes": {
+            "pt": "Dados meteorológicos históricos de estações automáticas de 2000 a 2026, além de links para boletins agroclimatológicos e Sisdagro.",
+            "en": "Historical weather data from automatic stations from 2000 to 2026, plus links to agroclimatological bulletins and Sisdagro.",
+            "es": "Datos meteorológicos históricos de estaciones automáticas de 2000 a 2026, además de enlaces a boletines agroclimatológicos y Sisdagro."
+          },
+          "frequency": {
+            "pt": "Um pacote por ano, liberado uma vez por ano",
+            "en": "One package per year, released once a year",
+            "es": "Un paquete por año, liberado una vez al año"
+          },
+          "formats": [
+            "zip"
+          ],
+          "license": {
+            "pt": "não declarada na página",
+            "en": "not declared on the page",
+            "es": "no declarada en la página"
+          },
+          "license_url": "",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "veiculos-e-transito",
+      "name": {
+        "pt": "Veículos e trânsito",
+        "en": "Vehicles and traffic",
+        "es": "Vehículos y tránsito"
+      },
+      "intro": {
+        "pt": "Frota de veículos, acidentes nas rodovias federais e transporte terrestre.",
+        "en": "Vehicle fleet, accidents on federal highways and land transport.",
+        "es": "Flota de vehículos, accidentes en las carreteras federales y transporte terrestre."
+      },
+      "sources": [
+        {
+          "id": "senatran-frota-de-veiculos",
+          "name": "Frota de veículos (SENATRAN)",
+          "body": "SENATRAN, Ministério dos Transportes",
+          "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026",
+          "publishes": {
+            "pt": "Frota nacional por UF, município e tipo de veículo, com cortes por combustível, marca, ano de fabricação e outros.",
+            "en": "National fleet by state, municipality and vehicle type, with cuts by fuel, brand, year of manufacture and others.",
+            "es": "Flota nacional por estado, municipio y tipo de vehículo, con cortes por combustible, marca, año de fabricación y otros."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "xlsx"
+          ],
+          "license": {
+            "pt": "rodapé do site: conteúdo sob CC BY-ND 3.0, sem licença específica para os dados nesta página",
+            "en": "site footer: content under CC BY-ND 3.0, with no specific license for the data on this page",
+            "es": "pie del sitio: contenido bajo CC BY-ND 3.0, sin licencia específica para los datos en esta página"
+          },
+          "license_url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "prf-dados-abertos",
+          "name": "Dados abertos da PRF (acidentes em rodovias federais)",
+          "body": "PRF",
+          "url": "https://www.gov.br/prf/pt-br/acesso-a-informacao/dados-abertos/dados-abertos-da-prf",
+          "publishes": {
+            "pt": "Acidentes em rodovias federais por ocorrência e por pessoa, com arquivos anuais.",
+            "en": "Federal highway crashes by occurrence and by person, in yearly files.",
+            "es": "Accidentes en carreteras federales por ocurrencia y por persona, en archivos anuales."
+          },
+          "frequency": {
+            "pt": "Mensal, conforme a página.",
+            "en": "Monthly, as stated on the page.",
+            "es": "Mensual, según la página."
+          },
+          "formats": [
+            "csv"
+          ],
+          "license": {
+            "pt": "rodapé do site: conteúdo sob CC BY-ND 3.0, sem licença específica para os dados nesta página",
+            "en": "site footer: content under CC BY-ND 3.0, with no specific license for the data on this page",
+            "es": "pie del sitio: contenido bajo CC BY-ND 3.0, sin licencia específica para los datos en esta página"
+          },
+          "license_url": "https://www.gov.br/prf/pt-br/acesso-a-informacao/dados-abertos/dados-abertos-da-prf",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "antt-dados-abertos",
+          "name": "Portal de Dados Abertos da ANTT",
+          "body": "ANTT",
+          "url": "https://dados.antt.gov.br/",
+          "publishes": {
+            "pt": "Conjuntos sobre cargas, ferrovias, rodovias, passageiros, fiscalização e ouvidoria.",
+            "en": "Datasets on cargo, railways, highways, passengers, inspection and ombudsman.",
+            "es": "Conjuntos sobre cargas, ferrocarriles, carreteras, pasajeros, fiscalización y defensoría."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "csv",
+            "json",
+            "pdf"
+          ],
+          "license": {
+            "pt": "Creative Commons Atribuição, declarada como filtro de licença dos conjuntos (versão não informada).",
+            "en": "Creative Commons Attribution, shown as the license filter of the datasets (version not stated).",
+            "es": "Creative Commons Atribución, indicada como filtro de licencia de los conjuntos (versión no informada)."
+          },
+          "license_url": "https://dados.antt.gov.br/dataset/",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "energia",
+      "name": {
+        "pt": "Energia",
+        "en": "Energy",
+        "es": "Energía"
+      },
+      "intro": {
+        "pt": "Geração, consumo e tarifas de energia elétrica e preços de combustíveis.",
+        "en": "Electricity generation, consumption and tariffs and fuel prices.",
+        "es": "Generación, consumo y tarifas de energía eléctrica y precios de combustibles."
+      },
+      "sources": [
+        {
+          "id": "aneel-dados-abertos",
+          "name": "Portal de Dados Abertos da ANEEL",
+          "body": "ANEEL",
+          "url": "https://dadosabertos.aneel.gov.br/",
+          "publishes": {
+            "pt": "Tarifas das distribuidoras, geração, transmissão (SIGA, SIGET) e ouvidoria setorial.",
+            "en": "Distributor tariffs, generation, transmission (SIGA, SIGET) and sector ombudsman data.",
+            "es": "Tarifas de distribuidoras, generación, transmisión (SIGA, SIGET) y defensoría sectorial."
+          },
+          "frequency": {
+            "pt": "Varia por conjunto; o conjunto de tarifas declara atualização semanal.",
+            "en": "Varies by dataset; the tariffs dataset declares weekly updates.",
+            "es": "Varía según el conjunto; el conjunto de tarifas declara actualización semanal."
+          },
+          "formats": [
+            "csv",
+            "xml",
+            "pdf",
+            "api",
+            "parquet"
+          ],
+          "license": {
+            "pt": "ODbL (Open Data Commons Open Database License), declarada na página do conjunto.",
+            "en": "ODbL (Open Data Commons Open Database License), declared on the dataset page.",
+            "es": "ODbL (Open Data Commons Open Database License), declarada en la página del conjunto."
+          },
+          "license_url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "ons-dados-abertos",
+          "name": "Portal de Dados Abertos do ONS",
+          "body": "ONS",
+          "url": "https://dados.ons.org.br/",
+          "publishes": {
+            "pt": "Dados históricos do setor elétrico: carga, geração, reservatórios, transmissão, intercâmbio e confiabilidade.",
+            "en": "Historical electricity sector data: load, generation, reservoirs, transmission, interchange and reliability.",
+            "es": "Datos históricos del sector eléctrico: carga, generación, embalses, transmisión, intercambio y confiabilidad."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "csv",
+            "json",
+            "pdf",
+            "parquet"
+          ],
+          "license": {
+            "pt": "Creative Commons Attribution, declarada na página do conjunto Carga de Energia.",
+            "en": "Creative Commons Attribution, declared on the Energy Load dataset page.",
+            "es": "Creative Commons Attribution, declarada en la página del conjunto Carga de Energía."
+          },
+          "license_url": "https://dados.ons.org.br/dataset/carga-energia",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "anp-dados-abertos-precos-combustiveis",
+          "name": "Dados abertos da ANP, série histórica de preços de combustíveis e GLP",
+          "body": "ANP",
+          "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/serie-historica-de-precos-de-combustiveis",
+          "publishes": {
+            "pt": "Preços de revenda de combustíveis automotivos e GLP P13 da pesquisa semanal, com séries históricas; o índice traz também vendas e produção.",
+            "en": "Retail prices of automotive fuels and LPG P13 from the weekly survey, with historical series; the index also lists sales and production.",
+            "es": "Precios de reventa de combustibles automotores y GLP P13 de la encuesta semanal, con series históricas; el índice incluye también ventas y producción."
+          },
+          "frequency": {
+            "pt": "Pesquisa semanal; a página mostra atualização em 11/12/2026.",
+            "en": "Weekly survey; the page shows an update on 11/12/2026.",
+            "es": "Encuesta semanal; la página muestra actualización el 11/12/2026."
+          },
+          "formats": [
+            "csv"
+          ],
+          "license": {
+            "pt": "rodapé do site: conteúdo sob CC BY-ND 3.0, sem licença específica para os dados nesta página",
+            "en": "site footer: content under CC BY-ND 3.0, with no specific license for the data on this page",
+            "es": "pie del sitio: contenido bajo CC BY-ND 3.0, sin licencia específica para los datos en esta página"
+          },
+          "license_url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/serie-historica-de-precos-de-combustiveis",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "epe-publicacoes-dados-abertos",
+          "name": "EPE, publicações e dados abertos (Balanço Energético Nacional, anuários, PDE)",
+          "body": "EPE",
+          "url": "https://www.epe.gov.br/pt/publicacoes-dados-abertos/publicacoes",
+          "publishes": {
+            "pt": "Balanço Energético Nacional, Anuário Estatístico de Energia Elétrica, Plano Decenal de Expansão, bases de dados e ferramentas interativas.",
+            "en": "National Energy Balance, Electric Energy Statistical Yearbook, Ten-Year Expansion Plan, databases and interactive tools.",
+            "es": "Balance Energético Nacional, Anuario Estadístico de Energía Eléctrica, Plan Decenal de Expansión, bases de datos y herramientas interactivas."
+          },
+          "frequency": {
+            "pt": "não informada na página",
+            "en": "not stated on the page",
+            "es": "no informada en la página"
+          },
+          "formats": [
+            "painel"
+          ],
+          "license": {
+            "pt": "Creative Commons Atribuição 4.0 Internacional (CC BY 4.0), declarada no rodapé do site.",
+            "en": "Creative Commons Attribution 4.0 International (CC BY 4.0), declared in the site footer.",
+            "es": "Creative Commons Atribución 4.0 Internacional (CC BY 4.0), declarada en el pie del sitio."
+          },
+          "license_url": "https://www.epe.gov.br/pt/publicacoes-dados-abertos/publicacoes",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "telecom-e-tecnologia",
+      "name": {
+        "pt": "Telecom e tecnologia",
+        "en": "Telecom and technology",
+        "es": "Telecom y tecnología"
+      },
+      "intro": {
+        "pt": "Acesso a internet e telefonia, uso de tecnologia por domicílios e empresas.",
+        "en": "Internet and phone access, technology use by households and companies.",
+        "es": "Acceso a internet y telefonía, uso de tecnología por hogares y empresas."
+      },
+      "sources": [
+        {
+          "id": "anatel-paineis-dados-abertos",
+          "name": "Painéis de Dados e Dados Abertos da Anatel",
+          "body": "Anatel",
+          "url": "https://informacoes.anatel.gov.br/paineis/",
+          "publishes": {
+            "pt": "Painéis de dados setoriais, plano de dados abertos com bases como indicadores econômicos, qualidade e licenciamento, publicadas em dados.gov.br.",
+            "en": "Sector data dashboards and an open data plan with bases such as economic indicators, quality and licensing, published on dados.gov.br.",
+            "es": "Paneles de datos sectoriales y plan de datos abiertos con bases como indicadores económicos, calidad y licenciamiento, publicadas en dados.gov.br."
+          },
+          "frequency": {
+            "pt": "Plano de dados abertos vigente de junho de 2025 a junho de 2027; periodicidade das bases não informada na página",
+            "en": "Open data plan in force from June 2025 to June 2027; update cycle of the bases not stated on the page",
+            "es": "Plan de datos abiertos vigente de junio de 2025 a junio de 2027; periodicidad de las bases no informada en la página"
+          },
+          "formats": [
+            "painel"
+          ],
+          "license": {
+            "pt": "não declarada na página",
+            "en": "not declared on the page",
+            "es": "no declarada en la página"
+          },
+          "license_url": "",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "cetic-tic-domicilios",
+          "name": "TIC Domicílios",
+          "body": "Cetic.br, NIC.br",
+          "url": "https://cetic.br/pt/pesquisa/domicilios/",
+          "publishes": {
+            "pt": "Indicadores sobre acesso e uso de internet e computador por domicílios e indivíduos, com tabelas, publicações e microdados.",
+            "en": "Indicators on household and individual access to and use of the internet and computers, with tables, publications and microdata.",
+            "es": "Indicadores sobre acceso y uso de internet y computadora en hogares e individuos, con tablas, publicaciones y microdatos."
+          },
+          "frequency": {
+            "pt": "Realizada anualmente desde 2005",
+            "en": "Conducted annually since 2005",
+            "es": "Realizada anualmente desde 2005"
+          },
+          "formats": [
+            "ods",
+            "xlsx"
+          ],
+          "license": {
+            "pt": "Atribuição 4.0 Internacional (CC BY 4.0)",
+            "en": "Attribution 4.0 International (CC BY 4.0)",
+            "es": "Atribución 4.0 Internacional (CC BY 4.0)"
+          },
+          "license_url": "https://cetic.br/pt/pesquisa/domicilios/microdados/",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "cetic-tic-empresas",
+          "name": "TIC Empresas",
+          "body": "Cetic.br, NIC.br",
+          "url": "https://cetic.br/pt/pesquisa/empresas/",
+          "publishes": {
+            "pt": "Adoção de tecnologias de informação e comunicação em empresas com 10 ou mais pessoas ocupadas, com tabelas, microdados e publicações.",
+            "en": "Adoption of information and communication technologies in firms with 10 or more employees, with tables, microdata and publications.",
+            "es": "Adopción de tecnologías de información y comunicación en empresas con 10 o más personas ocupadas, con tablas, microdatos y publicaciones."
+          },
+          "frequency": {
+            "pt": "Anual, exceto de 2015 a 2023, quando foi a cada dois anos",
+            "en": "Annual, except from 2015 to 2023, when it ran every two years",
+            "es": "Anual, excepto de 2015 a 2023, cuando fue cada dos años"
+          },
+          "formats": [
+            "nao-verificado"
+          ],
+          "license": {
+            "pt": "não declarada na página",
+            "en": "not declared on the page",
+            "es": "no declarada en la página"
+          },
+          "license_url": "",
+          "checked": "2026-12-18"
+        },
+        {
+          "id": "ibge-pnad-tic",
+          "name": "PNAD Contínua, acesso à internet e à televisão e posse de telefone móvel celular",
+          "body": "IBGE",
+          "url": "https://sidra.ibge.gov.br/",
+          "publishes": {
+            "pt": "Domicílios e pessoas com acesso a internet, equipamento usado, finalidade do uso e posse de celular, por estado.",
+            "en": "Households and people with internet access, device used, purpose of use and mobile phone ownership, by state.",
+            "es": "Hogares y personas con acceso a internet, equipo usado, finalidad del uso y tenencia de celular, por estado."
+          },
+          "frequency": {
+            "pt": "anual; a edição com dados de 2025 saiu no SIDRA em 02/07/2026",
+            "en": "annual; the edition with 2025 data was released on SIDRA on 2026-07-02",
+            "es": "anual; la edición con datos de 2025 se publicó en SIDRA el 02/07/2026"
+          },
+          "formats": [
+            "painel",
+            "csv",
+            "xlsx",
+            "ods",
+            "api"
+          ],
+          "license": {
+            "pt": "não declarada na página; o Termo de Uso do portal do IBGE não traz licença para os dados",
+            "en": "not stated on the page; the IBGE portal terms of use grant no license for the data",
+            "es": "no declarada en la página; los términos de uso del portal del IBGE no otorgan licencia para los datos"
+          },
+          "license_url": "https://www.ibge.gov.br/acesso-informacao/acoes-e-programas/politica-de-privacidade.html",
+          "checked": "2026-12-18"
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Mapa de Empresas do governo federal",
+      "url": "https://www.gov.br/empresas-e-negocios/pt-br/mapa-de-empresas",
+      "reason": {
+        "pt": "página oficial não abriu na conferência (exigiu verificação humana)",
+        "en": "official page did not open during the check (required human verification)",
+        "es": "la página oficial no abrió en la verificación (exigió verificación humana)"
+      }
+    },
+    {
+      "name": "CONFAZ, dados de ICMS",
+      "url": "https://www.confaz.fazenda.gov.br/",
+      "reason": {
+        "pt": "a página oficial abriu, mas não declara dados abertos de ICMS, só atos normativos",
+        "en": "the official page opened but declares no ICMS open data, only legal acts",
+        "es": "la página oficial abrió, pero no declara datos abiertos de ICMS, solo actos normativos"
+      }
+    },
+    {
+      "name": "e-MEC (cadastro de instituições e cursos) e dadosabertos.mec.gov.br",
+      "url": "https://dadosabertos.mec.gov.br/",
+      "reason": {
+        "pt": "página oficial não abriu na conferência",
+        "en": "official page did not open during verification",
+        "es": "la página oficial no abrió durante la verificación"
+      }
+    },
+    {
+      "name": "STF Transparência e Corte Aberta (estatísticas do STF)",
+      "url": "https://transparencia.stf.jus.br/",
+      "reason": {
+        "pt": "página oficial não abriu na conferência",
+        "en": "official page did not open during verification",
+        "es": "la página oficial no abrió durante la verificación"
+      }
+    },
+    {
+      "name": "CFM estatísticas de médicos",
+      "url": "https://portal.cfm.org.br/crm-estatisticas/",
+      "reason": {
+        "pt": "página oficial não abriu na conferência (a URL testada retornou página não encontrada)",
+        "en": "official page did not open during verification (the tested URL returned page not found)",
+        "es": "la página oficial no abrió durante la verificación (la URL probada devolvió página no encontrada)"
+      }
+    },
+    {
+      "name": "FipeZap, índice de preços de imóveis (Fipe)",
+      "url": "https://www.fipe.org.br/pt-br/indices/fipezap/",
+      "reason": {
+        "pt": "Entidade privada; a página só traz direitos reservados, sem publicação aberta nem termos de reuso conferidos.",
+        "en": "Private entity; the page only shows all rights reserved, with no open publication or reuse terms found.",
+        "es": "Entidad privada; la página solo indica derechos reservados, sin publicación abierta ni términos de reutilización verificados."
+      }
+    },
+    {
+      "name": "Tabela Fipe de veículos",
+      "url": "https://www.fipe.org.br/pt-br/indices/veiculos/",
+      "reason": {
+        "pt": "Consulta pública gratuita modelo a modelo, mas a página declara que não há download de arquivos e não traz termos de reuso.",
+        "en": "Free public lookup model by model, but the page states there is no file download and shows no reuse terms.",
+        "es": "Consulta pública gratuita modelo por modelo, pero la página declara que no hay descarga de archivos y no trae términos de reutilización."
+      }
+    },
+    {
+      "name": "ANFAVEA, estatísticas",
+      "url": "https://www.anfavea.com.br/estatisticas",
+      "reason": {
+        "pt": "Página oficial não abriu na conferência (erro 406); entidade privada sem confirmação de publicação gratuita.",
+        "en": "Official page did not open during the check (error 406); private entity with no confirmed free publication.",
+        "es": "La página oficial no abrió en la verificación (error 406); entidad privada sin publicación gratuita confirmada."
+      }
+    },
+    {
+      "name": "Secovi-SP, pesquisa do mercado imobiliário",
+      "url": "https://www.secovi.com.br/",
+      "reason": {
+        "pt": "Entidade privada; a página de pesquisas não abriu na conferência e a publicação gratuita não foi confirmada.",
+        "en": "Private entity; the research page did not open during the check and free publication was not confirmed.",
+        "es": "Entidad privada; la página de investigaciones no abrió en la verificación y no se confirmó publicación gratuita."
+      }
+    },
+    {
+      "name": "CBIC, banco de dados",
+      "url": "https://cbic.org.br/inovacao/banco-de-dados/",
+      "reason": {
+        "pt": "Página oficial não abriu na conferência (erro 404); entidade privada sem confirmação de acesso aberto.",
+        "en": "Official page did not open during the check (error 404); private entity with no confirmed open access.",
+        "es": "La página oficial no abrió en la verificación (error 404); entidad privada sin acceso abierto confirmado."
+      }
+    },
+    {
+      "name": "B3, market data e índices",
+      "url": "https://www.b3.com.br/pt_br/market-data-e-indices/",
+      "reason": {
+        "pt": "Entidade privada; a página abriu, mas não declara dado público gratuito nem termos de reuso conferidos.",
+        "en": "Private entity; the page opened but does not declare free public data or reuse terms.",
+        "es": "Entidad privada; la página abrió, pero no declara datos públicos gratuitos ni términos de reutilización verificados."
+      }
+    },
+    {
+      "name": "Ministério das Cidades, dados abertos",
+      "url": "https://dados.gov.br/dados/organizacoes/visualizar/ministerio-das-cidades",
+      "reason": {
+        "pt": "Página oficial depende de JavaScript e não mostrou conteúdo na conferência.",
+        "en": "Official page depends on JavaScript and showed no content during the check.",
+        "es": "La página oficial depende de JavaScript y no mostró contenido en la verificación."
+      }
+    },
+    {
+      "name": "MAPA Dados Abertos e AGROSTAT",
+      "url": "https://indicadores.agricultura.gov.br/agrostat/index.htm",
+      "reason": {
+        "pt": "página oficial não abriu na conferência",
+        "en": "official page did not open during the check",
+        "es": "la página oficial no abrió en la verificación"
+      }
+    },
+    {
+      "name": "Embratur dados abertos",
+      "url": "https://dados.embratur.com.br",
+      "reason": {
+        "pt": "página oficial não abriu na conferência",
+        "en": "official page did not open during the check",
+        "es": "la página oficial no abrió en la verificación"
+      }
+    },
+    {
+      "name": "Cadastur",
+      "url": "https://cadastur.turismo.gov.br/",
+      "reason": {
+        "pt": "página oficial não abriu na conferência (só carregou o título, sem conteúdo); os cadastros de prestadores constam no portal de dados abertos do Ministério do Turismo",
+        "en": "official page did not open during the check (only the title loaded, no content); provider registers appear on the Ministry of Tourism open data portal",
+        "es": "la página oficial no abrió en la verificación (solo cargó el título, sin contenido); los registros de prestadores figuran en el portal de datos abiertos del Ministerio de Turismo"
+      }
+    },
+    {
+      "name": "Registro.br estatísticas de domínios",
+      "url": "https://registro.br/estatisticas/",
+      "reason": {
+        "pt": "página oficial não abriu na conferência (conteúdo não carregou)",
+        "en": "official page did not open during the check (content did not load)",
+        "es": "la página oficial no abrió en la verificación (el contenido no cargó)"
+      }
+    },
+    {
+      "name": "Ministério do Turismo, Dados e Fatos",
+      "url": "https://www.gov.br/turismo/pt-br/assuntos/dados-e-fatos",
+      "reason": {
+        "pt": "página oficial não abriu na conferência (erro 401)",
+        "en": "official page did not open during the check (401 error)",
+        "es": "la página oficial no abrió en la verificación (error 401)"
+      }
+    }
+  ]
+}
