@@ -41,6 +41,7 @@ Creada y mantenida por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 - [Limitaciones](#limitaciones)
 - [Método](#método)
 - [Formatos de los archivos](#formatos-de-los-archivos)
+- [Más información](#más-información)
 - [Repositorios relacionados](#repositorios-relacionados)
 - [Cómo contribuir](#cómo-contribuir)
 - [Autor](#autor)
@@ -363,6 +364,16 @@ python scripts/build.py
 
 GitHub Actions ejecuta `python scripts/build.py --check` en cada push y
 pull request, y falla si el CSV o los READMEs están desactualizados.
+
+## Más información
+
+Estas páginas están escritas en portugués de Brasil.
+
+- [Information gain em SEO e a patente do Google](https://lucasferraz.com/blog/information-gain-em-seo/) (artículo de Lucas Ferraz): qué prueba y qué no prueba la patente de ganancia de información de Google, y un método para aplicarla al contenido.
+- [Schema Dataset para publicar dados abertos citáveis](https://lucasferraz.com/blog/schema-dataset-e-dados-abertos/) (artículo de Lucas Ferraz): cómo marcar datos abiertos con el schema Dataset, licencia y cobertura para que se puedan encontrar y citar.
+- [Tipos de fonte nas respostas de IA a pequenas empresas no Brasil](https://lucasferraz.com/estudos/tipos-de-fonte-nas-respostas-de-ia/) (estudio de Lucas Ferraz): qué tipos de fuente citan cinco IA al responder sobre pequeñas empresas en Brasil, con método y datos.
+- [O que é E-E-A-T?](https://lucasferrazseo.com/glossario/e-e-a-t/) (entrada del glosario de Lucas Ferraz SEO): experiencia, especialización, autoridad y confianza, y cómo mostrarlas en el sitio.
+- [Marketing digital por segmento](https://lucasferrazseo.com/segmentos/) (Lucas Ferraz SEO): páginas por segmento, como abogados, médicos y psicólogos, sobre la búsqueda en Google y las respuestas de IA.
 
 ## Repositorios relacionados
 
