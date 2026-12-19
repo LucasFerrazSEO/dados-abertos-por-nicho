@@ -13,7 +13,7 @@ la licencia o los términos de uso, el enlace y la fecha de verificación.
 Las fuentes de pago, descontinuadas, cerradas o no oficiales aparecen
 aparte, con el motivo.
 
-Creada y mantenida por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, con contenido bajo CC BY 4.0 y código bajo la licencia MIT. Para citarla, use **Cite this repository** en GitHub (`CITATION.cff`).
+Creada y mantenida por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, con contenido bajo CC BY 4.0 y código bajo la licencia MIT. Para citarla, use **Cite this repository** en GitHub (`CITATION.cff`).
 
 ## De un vistazo
 
@@ -27,7 +27,7 @@ Creada y mantenida por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Superficies relacionadas | Búsqueda de Google, AI Overviews, AI Mode, ChatGPT, Gemini, Perplexity, Claude |
 | Limitaciones | Los portales cambian de dirección, las licencias cambian y la frecuencia es la que declara la fuente. Vea [Limitaciones](#limitaciones) |
 | Licencia | Contenido CC BY 4.0, código MIT. Los datos de cada fuente siguen su propia licencia o términos |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con negocio en cualquier país |
+| Autor | Lucas Ferraz |
 | Cómo citar | `Cite this repository` (`CITATION.cff`), ids estables como `ibge-sidra` o `tabnet-datasus` |
 
 ## Contenido
@@ -367,13 +367,9 @@ pull request, y falla si el CSV o los READMEs están desactualizados.
 
 ## Más información
 
-Estas páginas están escritas en portugués de Brasil.
+Esta página está escrita en portugués de Brasil.
 
-- [Information gain em SEO e a patente do Google](https://lucasferraz.com/blog/information-gain-em-seo/) (artículo de Lucas Ferraz): qué prueba y qué no prueba la patente de ganancia de información de Google, y un método para aplicarla al contenido.
 - [Schema Dataset para publicar dados abertos citáveis](https://lucasferraz.com/blog/schema-dataset-e-dados-abertos/) (artículo de Lucas Ferraz): cómo marcar datos abiertos con el schema Dataset, licencia y cobertura para que se puedan encontrar y citar.
-- [Tipos de fonte nas respostas de IA a pequenas empresas no Brasil](https://lucasferraz.com/estudos/tipos-de-fonte-nas-respostas-de-ia/) (estudio de Lucas Ferraz): qué tipos de fuente citan cinco IA al responder sobre pequeñas empresas en Brasil, con método y datos.
-- [O que é E-E-A-T?](https://lucasferrazseo.com/glossario/e-e-a-t/) (entrada del glosario de Lucas Ferraz SEO): experiencia, especialización, autoridad y confianza, y cómo mostrarlas en el sitio.
-- [Marketing digital por segmento](https://lucasferrazseo.com/segmentos/) (Lucas Ferraz SEO): páginas por segmento, como abogados, médicos y psicólogos, sobre la búsqueda en Google y las respuestas de IA.
 
 ## Repositorios relacionados
 
